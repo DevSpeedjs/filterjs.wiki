@@ -1,8 +1,11 @@
 # Quick start
 
+#### installation
+
 ```sh
  npm i devspeed-filterjs
 ```
+#### setup
 
 ```js
 const {TextFilter} = require('devspeed-filterjs');
