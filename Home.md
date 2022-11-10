@@ -16,3 +16,13 @@ const message = new TextFilter({
   customBlacklist: ['foo', 'aah'], // create the custom blacklist.
 })
 ```
+
+***
+
+
+# FilterTextOptions 
+## text: `string`
+
+> The text that is being manipulated
+
+
