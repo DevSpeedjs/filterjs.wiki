@@ -18,11 +18,3 @@ const message = new TextFilter({
 ```
 
 ***
-
-
-# FilterTextOptions 
-## text: `string`
-
-> The text that is being manipulated
-
-
